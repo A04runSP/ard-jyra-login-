@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ARD · Login</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="page">
+      <section class="card" aria-label="ARD login">
+        <header class="brand-block">
+          <div class="logo-wrap" aria-hidden="true">
+            <svg class="ram-logo" viewBox="0 0 220 160" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <linearGradient id="hornLeft" x1="10" y1="0" x2="100" y2="120" gradientUnits="userSpaceOnUse">
+                  <stop stop-color="#66E6FF" />
+                  <stop offset="1" stop-color="#7159FF" />
+                </linearGradient>
+                <linearGradient id="hornRight" x1="120" y1="0" x2="210" y2="120" gradientUnits="userSpaceOnUse">
+                  <stop stop-color="#FFB347" />
+                  <stop offset="1" stop-color="#FF4D8D" />
+                </linearGradient>
+                <linearGradient id="faceGlow" x1="70" y1="30" x2="150" y2="150" gradientUnits="userSpaceOnUse">
+                  <stop stop-color="#8A7CFF" />
+                  <stop offset="1" stop-color="#FF5D9E" />
+                </linearGradient>
+                <filter id="softGlow" x="-30%" y="-30%" width="160%" height="160%" color-interpolation-filters="sRGB">
+                  <feGaussianBlur stdDeviation="5" result="blur" />
+                  <feMerge>
+                    <feMergeNode in="blur" />
+                    <feMergeNode in="SourceGraphic" />
+                  </feMerge>
+                </filter>
+              </defs>
+
+              <path d="M55 90C20 84 16 45 44 28C67 14 96 26 98 52C99 66 87 79 72 80C60 81 53 73 53 65C53 59 57 53 63 51"
+                stroke="url(#hornLeft)" stroke-width="14" stroke-linecap="round" />
+              <path d="M165 90C200 84 204 45 176 28C153 14 124 26 122 52C121 66 133 79 148 80C160 81 167 73 167 65C167 59 163 53 157 51"
+                stroke="url(#hornRight)" stroke-width="14" stroke-linecap="round" />
+
+              <path d="M110 52C93 52 80 67 79 85C78 104 92 121 110 124C128 121 142 104 141 85C140 67 127 52 110 52Z"
+                fill="url(#faceGlow)" filter="url(#softGlow)" />
+              <path d="M96 92C98 84 104 77 110 77C116 77 122 84 124 92" stroke="#171123" stroke-width="5" stroke-linecap="round" />
+              <circle cx="98" cy="79" r="4" fill="#D8F8FF" />
+              <circle cx="122" cy="79" r="4" fill="#FFE2EF" />
+              <path d="M110 95L104 105H116L110 95Z" fill="#180F2D" />
+            </svg>
+          </div>
+
+          <h1 class="brand-name" aria-label="Aura Red Dawn">ARD</h1>
+          <p class="tagline">Aura Red Dawn</p>
+        </header>
+
+        <div class="divider" role="presentation"></div>
+
+        <button class="github-btn" type="button" aria-label="Continue with GitHub">
+          <svg width="20" height="20" viewBox="0 0 98 96" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path
+              fill="currentColor"
+              d="M48.9 0C21.9 0 0 22 0 49.2c0 21.8 14 40.3 33.4 46.8 2.4.5 3.3-1 3.3-2.3 0-1.1-.1-4.9-.1-8.9-13.6 3-16.5-5.8-16.5-5.8-2.2-5.8-5.4-7.3-5.4-7.3-4.4-3.1.3-3 .3-3 4.9.4 7.5 5.1 7.5 5.1 4.3 7.6 11.3 5.4 14.1 4.1.4-3.2 1.7-5.4 3.1-6.6-10.9-1.3-22.3-5.6-22.3-24.9 0-5.5 1.9-10 5.1-13.6-.5-1.2-2.2-6.4.5-13.3 0 0 4.2-1.4 13.8 5.2 4-1.1 8.3-1.7 12.6-1.8 4.3 0 8.6.6 12.6 1.8 9.6-6.6 13.8-5.2 13.8-5.2 2.7 6.9 1 12.1.5 13.3 3.2 3.6 5.1 8.1 5.1 13.6 0 19.3-11.4 23.6-22.3 24.8 1.8 1.6 3.3 4.7 3.3 9.5 0 6.8-.1 12.2-.1 13.9 0 1.3.9 2.9 3.4 2.3C84 89.5 98 71 98 49.2 98 22 76.1 0 48.9 0Z"
+            />
+          </svg>
+          Continue with GitHub
+        </button>
+
+        <p class="legal">By continuing, you agree to ARD's Terms and Privacy Policy.</p>
+      </section>
+    </main>
+  </body>
+</html>
